@@ -12,7 +12,7 @@ class Solution {
                 hero++;
             }
 
-            while(hero > k){
+            if(hero > k){
                 if(nums[left] == 0){
                     hero--;
                 }
